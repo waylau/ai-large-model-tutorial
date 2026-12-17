@@ -30,6 +30,8 @@
 * [Spring AI的核心价值与设计理念](https://www.imooc.com/article/400339)
 * [Spring AI与主流AI开发框架对比](https://www.imooc.com/article/400667)
 * [Spring AI的应用场景与未来展望](https://www.imooc.com/article/400815)
+* [Spring AI基础开发环境搭建](https://www.imooc.com/article/401107)
+* [Spring AI开发工具选型与配置](https://blog.csdn.net/kkkloveyou/article/details/172613026)
 
 ## Samples 示例
 
