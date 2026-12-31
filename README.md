@@ -32,6 +32,8 @@
 * [Spring AI的应用场景与未来展望](https://www.imooc.com/article/400815)
 * [Spring AI基础开发环境搭建](https://www.imooc.com/article/401107)
 * [Spring AI开发工具选型与配置](https://blog.csdn.net/kkkloveyou/article/details/172613026)
+* [Spring AI项目快速初始化](https://www.imooc.com/article/401659)
+* [快速开发第一个Spring AI程序](https://www.imooc.com/article/401988)
 
 ## Samples 示例
 
